@@ -1,0 +1,2 @@
+# RD05_OpenWRT
+OpenWRT port for AC1200 R4A RD05
