@@ -66,7 +66,7 @@ logd - 2024.04.26~85f10530-r1
 luci - 0.261023.00773
 luci-app-firewall - 0.261023.00773
 luci-app-package-manager - 0.261023.00773
-luci-base - 0.261201.43971
+luci-base - 0.261201.48413
 luci-light - 0.261023.00773
 luci-mod-admin-full - 0.261023.00773
 luci-mod-network - 0.261023.00773
