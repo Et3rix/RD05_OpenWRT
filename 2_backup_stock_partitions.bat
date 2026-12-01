@@ -30,7 +30,7 @@ set /p "RD05_SSH_PASS=Введите пароль SSH для root@%ROUTER_IP% (E
 set "SSH_ASKPASS=%ASKPASS_CMD%"
 set "SSH_ASKPASS_REQUIRE=force"
 set "DISPLAY=1"
-set "SSH_OPTS=-o LogLevel=ERROR -o ConnectTimeout=8 -o NumberOfPasswordPrompts=1 -o StrictHostKeyChecking=no -o UserKnownHostsFile=NUL -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedAlgorithms=+ssh-rsa -o KexAlgorithms=+diffie-hellman-group14-sha1,diffie-hellman-group1-sha1"
+set "SSH_OPTS=-o LogLevel=ERROR -o ConnectTimeout=8 -o NumberOfPasswordPrompts=1 -o StrictHostKeyChecking=no -o UserKnownHostsFile=NUL -o PubkeyAuthentication=no -o HostKeyAlgorithms=+ssh-rsa -o KexAlgorithms=+diffie-hellman-group14-sha1,diffie-hellman-group1-sha1"
 
 echo.
 echo Проверка связи и таблицы /proc/mtd...
