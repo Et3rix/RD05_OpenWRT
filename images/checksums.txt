@@ -1,18 +1,18 @@
 # Xiaomi Mi Router 4A Gigabit Edition (RD05) - OpenWrt 24.10-SNAPSHOT (Linux 6.6.114)
-# vermagic: a962eeb3334eec5fbc1313c6c6a9e85c
+# vermagic: fc56e3af846caba1cb265510d4d41375
 
 openwrt-rd05-kernel-cs6c.bin
   Size:   1835008 bytes
-  MD5:    2173daf4c0385aa062b1e65ff28c50af
-  SHA256: a3dc4527ea789cc6791e4288b07f62b2d2778ba733756dd995ca94bc90aaf542
+  MD5:    279990a92453ed4bd22cad299dcec384
+  SHA256: 7ff09888021972fc94a3c5d327c25fc311d0f570b62922bf86fbc65cf9796c7e
 
 openwrt-rd05-rootfs.bin
   Size:   4194308 bytes
-  MD5:    8f80fe461b920a930166c4e61247f2bd
-  SHA256: d03e81bf8eb41cf0d9d3b9c56533584daadd402be9e06d850e04416eff0ec2a8
+  MD5:    9b271feae47e7185195a1f91bfa69f7c
+  SHA256: 1c063bebc129e568f74a9b6f60df620014dc7c21ba588a5483ae5c24c9d11326
 
 openwrt-rd05-sysupgrade.bin
   Size:   7340853 bytes
-  MD5:    20d4f5ceafdb415558cc2c1105eeccf6
-  SHA256: fe4152488c9c9fff9383fc797f472d924e9e4131c6988e642c03384a262db541
+  MD5:    98cf4a19e22a9a3533bde5ca2a0ba2fe
+  SHA256: 0f1c083bd84a340f12a62dc63685471f73f2d4f3bb273483a0251b392ccf0339
 

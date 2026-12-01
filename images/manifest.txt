@@ -18,7 +18,7 @@ iwinfo - 2024.10.20~b94f066e-r1
 jansson4 - 2.14-r3
 jshn - 2025.07.23~49056d17-r1
 jsonfilter - 2025.04.18~8a86fb78-r1
-kernel - 6.6.114~a962eeb3334eec5fbc1313c6c6a9e85c-r1
+kernel - 6.6.114~fc56e3af846caba1cb265510d4d41375-r1
 kmod-cfg80211 - 6.6.114.6.12.96-r1
 kmod-crypto-crc32c - 6.6.114-r1
 kmod-crypto-hash - 6.6.114-r1
@@ -66,7 +66,7 @@ logd - 2024.04.26~85f10530-r1
 luci - 0.261023.00773
 luci-app-firewall - 0.261023.00773
 luci-app-package-manager - 0.261023.00773
-luci-base - 0.261201.48413
+luci-base - 0.261201.57719
 luci-light - 0.261023.00773
 luci-mod-admin-full - 0.261023.00773
 luci-mod-network - 0.261023.00773
