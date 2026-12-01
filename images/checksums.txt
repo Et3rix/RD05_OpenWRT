@@ -8,11 +8,11 @@ openwrt-rd05-kernel-cs6c.bin
 
 openwrt-rd05-rootfs.bin
   Size:   4194308 bytes
-  MD5:    9b271feae47e7185195a1f91bfa69f7c
-  SHA256: 1c063bebc129e568f74a9b6f60df620014dc7c21ba588a5483ae5c24c9d11326
+  MD5:    026d8f6caffa31f943a7e80a3c6ded4e
+  SHA256: adc567fdfc951621af273429b20f9ee988cbba37bb86cac0898c7c21f5878acd
 
 openwrt-rd05-sysupgrade.bin
   Size:   7340853 bytes
-  MD5:    98cf4a19e22a9a3533bde5ca2a0ba2fe
-  SHA256: 0f1c083bd84a340f12a62dc63685471f73f2d4f3bb273483a0251b392ccf0339
+  MD5:    bbd19682276e2b4cc6db1366910acc24
+  SHA256: efebb2045f4ef8e32340452a4f87050979d0a970b66082a5cec7b96d332a4f8f
 
